@@ -7,6 +7,7 @@ Built to backup user directories in the windows user directory.
 
 Source: 
 Depends on username as defined in windows [case insensitive].
+
 Destination: 
 Depends on drive that you want to backup to, in this drive a 'BACKUP' folder will be created.
 In 'BACKUP', a folder followed by a datestamp, will be created for every backed up folder.
