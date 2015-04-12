@@ -1,4 +1,4 @@
-# Backuper App
+## Backuper App
 
 ***
 [ver 1.2]
@@ -19,6 +19,6 @@ my reasoning to only allow these folders was to make it quick and with minimal h
 -- It will skip any file that already exists in the destination folder
 -- It will not be able to handle files with non simple latin characters
 
-[future improvements:]
+### Future improvements:
 - Add a feature to update files, not only add new ones
 - Fix the decoding issue
